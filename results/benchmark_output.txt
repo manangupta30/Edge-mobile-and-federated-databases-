@@ -1,0 +1,23 @@
+
+== e1_correctness ==
+  trials=200, converged_and_correct=200, pct=100.0
+
+== e2_delay ==
+  rows_per_replica=10, first_sync_ms=26.31, idle_sync_ms=10.5, bytes=3690
+  rows_per_replica=100, first_sync_ms=39.91, idle_sync_ms=16.05, bytes=36904
+  rows_per_replica=1000, first_sync_ms=74.52, idle_sync_ms=49.85, bytes=369013
+  rows_per_replica=5000, first_sync_ms=232.53, idle_sync_ms=154.87, bytes=1845019
+
+== e3_skew ==
+  skew_s=0, trials=50, lost_pct_wall_clock_lww=0.0, lost_pct_hlc=0.0
+  skew_s=1, trials=50, lost_pct_wall_clock_lww=12.0, lost_pct_hlc=0.0
+  skew_s=5, trials=50, lost_pct_wall_clock_lww=100.0, lost_pct_hlc=0.0
+  skew_s=60, trials=50, lost_pct_wall_clock_lww=100.0, lost_pct_hlc=0.0
+  skew_s=600, trials=50, lost_pct_wall_clock_lww=100.0, lost_pct_hlc=0.0
+
+== e4_flaky ==
+  loss_rate=0, mean_rounds=1, p95_rounds=1, max_rounds=1
+  loss_rate=0.25, mean_rounds=1.48, p95_rounds=3, max_rounds=5
+  loss_rate=0.5, mean_rounds=2.72, p95_rounds=6, max_rounds=9
+  loss_rate=0.75, mean_rounds=5.24, p95_rounds=11, max_rounds=20
+  loss_rate=0.9, mean_rounds=13.74, p95_rounds=34, max_rounds=54
